@@ -21,7 +21,7 @@ Lenovo@SHMILY-LENOVO MINGW64 ~ (master)
 $ cd "C:\Users\Lenovo\Documents\Kuliah\Semester 4\Pemrograman Web (TIK2032H)"
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H) (master)
-$ git clone https://github.com/shmilypantow/belajarGIT.git
+$ git clone https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
 Cloning into 'belajarGIT'...
 remote: Enumerating objects: 6, done.
 remote: Counting objects: 100% (6/6), done.
@@ -85,7 +85,7 @@ Delta compression using up to 2 threads
 Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 606 bytes | 46.00 KiB/s, done.
 Total 6 (delta 0), reused 0 (delta 0), pack-reused 0
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    5dcbb0d..1c68b1d  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -143,7 +143,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 588 bytes | 117.00 KiB/s, done.
 Total 6 (delta 1), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (1/1), done.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    1c68b1d..ce04358  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -202,7 +202,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 616 bytes | 154.00 KiB/s, done.
 Total 6 (delta 1), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (1/1), done.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    ce04358..928aaef  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -262,7 +262,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 548 bytes | 137.00 KiB/s, done.
 Total 6 (delta 2), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    928aaef..eb43732  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -323,7 +323,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 578 bytes | 72.00 KiB/s, done.
 Total 6 (delta 2), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    eb43732..3982c67  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -385,7 +385,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 551 bytes | 137.00 KiB/s, done.
 Total 6 (delta 2), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    3982c67..9000192  main -> main
 
 Lenovo@SHMILY-LENOVO MINGW64 ~/Documents/Kuliah/Semester 4/Pemrograman Web (TIK2032H)/BelajarGIT (main)
@@ -448,5 +448,5 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (6/6), 580 bytes | 145.00 KiB/s, done.
 Total 6 (delta 2), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/shmilypantow/belajarGIT.git
+To https://raw.githubusercontent.com/shmilymaria/belajarGIT/main/biostatistics/GIT_belajar_v1.6.zip
    9000192..28c3dfe  main -> main
